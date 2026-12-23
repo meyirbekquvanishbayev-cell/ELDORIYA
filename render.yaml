@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: eldoria-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ELDORIA_DATA
+        value: /tmp/eldoria-data
