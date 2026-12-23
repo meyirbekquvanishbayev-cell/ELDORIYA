@@ -1,0 +1,14 @@
+.godot/
+build/
+*.apk
+*.pck
+*.keystore
+*.jks
+*.p12
+*.idsig
+
+.godot/
+.env
+.env.*
+*.pem
+*.key
